@@ -1,3 +1,4 @@
 Today I am learning Git fundamentals
 This is version 2
 New branch is feature
+commit 2 in feture-branch
