@@ -1,0 +1,2 @@
+Today I am learning Git fundamentals
+This is version 2
